@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: #f5f7fa;
+  color: #303133;
+}
+
+.page-header {
+  margin-bottom: 16px;
+}
+
+.page-header h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #303133;
+}
+
+.filter-card,
+.table-card {
+  margin-bottom: 16px;
+}
+
+.el-button.btn-hover:hover,
+.el-input .el-input__wrapper:hover {
+  box-shadow: 0 0 0 1px #409eff inset;
+}
+
+.stat-positive {
+  color: #67c23a;
+  font-weight: 600;
+}
+
+.stat-negative {
+  color: #f56c6c;
+  font-weight: 600;
+}
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.login-header {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 24px;
+}
+
+.login-header h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+.login-header p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.login-card {
+  width: 420px;
+  padding: 8px;
+}
+
+.layout-brand {
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.layout-user {
+  color: #fff;
+  margin-right: 12px;
+}
